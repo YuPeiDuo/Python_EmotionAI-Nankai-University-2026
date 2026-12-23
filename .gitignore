@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local environments and editor files
+.venv/
+venv/
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Frontend dependencies and build output
+node_modules/
+ui/dist/
+
+# FER2013 dataset and generated analysis outputs
+data/
+outputs/
+*.log
+
+# Local test images/personal photos
+/test.jpg
